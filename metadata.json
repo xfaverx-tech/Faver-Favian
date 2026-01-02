@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Studio Master",
+  "description": "Un asistente didáctico experto para dominar Google AI Studio, con capacidades de RAG, búsqueda en tiempo real y tutoría multimodal en vivo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
